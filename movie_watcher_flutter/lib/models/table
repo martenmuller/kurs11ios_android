@@ -1,0 +1,17 @@
+movie_watcher_app
+
+id  string
+title   string
+genre   string
+description string
+imageUrl    string
+videoUrl    string
+
+
+field 	value
+id 	1
+title 	Inception
+genre 	Sci-Fi
+description 	Sci Fi thriller about dreams
+imageUrl 	https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg
+videoUrl 	https://www.youtube.com/watch?v=YoHD9XEInc0

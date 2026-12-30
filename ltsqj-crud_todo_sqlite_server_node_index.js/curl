@@ -1,0 +1,5 @@
+curl --location 'localhost:3000/todos' \
+--header 'Content-Type: application/json' \
+--data '{
+    "title":"Take clothes for laundry"
+}'

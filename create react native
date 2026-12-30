@@ -1,0 +1,9 @@
+npx create-expo-app socketChatApp --template blank
+
+cd socketChatApp
+
+npm install react@18.2.0 react-dom@18.2.0
+
+npx expo install socket.io-client @react-navigation/native @react-navigation/stack
+
+npx expo install react-native-web react-dom @expo/metro-runtime

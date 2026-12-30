@@ -1,0 +1,22 @@
+npx create-expo-app myNotifications --template blank
+
+cd myNotifications
+
+npx expo install @react-native-firebase/app
+
+npx expo install @react-native-firebase/messaging
+
+npx expo install expo-notifications
+
+npx expo install react-native-web react-dom @expo/metro-runtime
+
+
+// android
+npx expo prebuild --platform android
+npx expo prebuild --platform ios
+
+
+###
+npx expo install expo-av
+npx expo install react-native-web react-dom @expo/metro-runtime
+
